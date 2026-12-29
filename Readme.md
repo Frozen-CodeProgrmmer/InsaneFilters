@@ -6,7 +6,7 @@ Insane Filters is CLI tool that applies a user-selected filter to a BMP image.
 
 ### Build Instructions
 
-Simply type `make` in the terminal.
+Simply type `make` in the terminal. The complier specified in `Makefile` is clang++ and the target is C++17.
 
 ### Filter Options
 
@@ -40,3 +40,5 @@ Here's and example with the `red_monochrome` filter:
 __End Result:__
 
 ![alt text](image-1.png)
+
+You can find sample images in `images/`.
