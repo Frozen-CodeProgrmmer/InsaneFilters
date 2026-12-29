@@ -41,4 +41,4 @@ __End Result:__
 
 ![alt text](image-1.png)
 
-You can find sample images in `images/`.
+You can find sample images in `images/`. The 2 `.png` files in the directory are the ones used in this README, they are not sample images (obv, this is a an app for `.bmp` files).
